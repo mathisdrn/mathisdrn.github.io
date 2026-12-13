@@ -5,8 +5,22 @@
 		<div class="project-card__header">
 			<div class="project-card__title-group">
 				<div class="project-card__title">
-					{% if article.url %}
-						<a href="{{ article.url }}">{{ article.title }}</a>
+					{% assign primary_link = article.primary_link %}
+					{% unless primary_link %}
+						{% if article.url %}
+							{% assign primary_link = article.url %}
+						{% elsif article.demo and article.demo contains "mathisdrn.github.io" %}
+							{% assign primary_link = article.demo %}
+						{% elsif article.code %}
+							{% assign primary_link = article.code %}
+						{% elsif article.demo %}
+							{% assign primary_link = article.demo %}
+						{% elsif article.pdf %}
+							{% assign primary_link = article.pdf %}
+						{% endif %}
+					{% endunless %}
+					{% if primary_link %}
+						<a href="{{ primary_link }}">{{ article.title }}</a>
 					{% else %}
 						{{ article.title }}
 					{% endif %}
@@ -40,6 +54,7 @@
 		<div class="project-card__description" id="desc-{{ include.id }}">
 			{{ article.description | markdownify }}
 		</div>
+		<button class="project-card__more-btn" type="button" data-target="desc-{{ include.id }}" aria-expanded="false" hidden>more</button>
 
 		{% if article.technologies.size > 0 %}
 		<div class="project-card__technologies">
@@ -62,13 +77,18 @@
 	{% if article.url or article.demo or article.code or article.pdf %}
 	<div class="project-card__footer">
 		<div class="project-card__links">
+			{% assign is_gh_pages_demo = false %}
+			{% if article.demo and article.demo contains "mathisdrn.github.io" %}
+				{% assign is_gh_pages_demo = true %}
+			{% endif %}
+
 			{% if article.url %}
 			<a href="{{ article.url }}">
 				<i class="fas fa-link" aria-hidden="true"></i> Project
 			</a>
 			{% endif %}
 
-			{% if article.demo %}
+			{% if article.demo and is_gh_pages_demo %}
 			<a href="{{ article.demo }}">
 				<i class="fas fa-play" aria-hidden="true"></i> Demo
 			</a>
@@ -77,6 +97,12 @@
 			{% if article.code %}
 			<a href="{{ article.code }}">
 				<i class="fas fa-code" aria-hidden="true"></i> Code
+			</a>
+			{% endif %}
+
+			{% if article.demo and is_gh_pages_demo == false %}
+			<a href="{{ article.demo }}">
+				<i class="fas fa-play" aria-hidden="true"></i> Demo
 			</a>
 			{% endif %}
 

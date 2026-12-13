@@ -5,12 +5,12 @@
   <!-- Enable responsiveness on mobile devices -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Personal website of Mathis Derenne, Data Science student interested in Machine Learning and Data Engineering." />
+  <meta name="description" content="Personal website of Mathis Derenne, Forward Deployed Engineer at Taktile with a machine learning and data warehousing background." />
 
   <!-- Share card -->
   <meta property="og:url" content="{{ page.url | absolute_url }}" />
   <meta property="og:title" content="Mathis Derenne" />
-  <meta property="og:description" content="Personal website of Mathis Derenne, Data Science student interested in Machine Learning and Data Engineering." />
+  <meta property="og:description" content="Personal website of Mathis Derenne, Forward Deployed Engineer at Taktile with a machine learning and data warehousing background." />
   <meta property="og:image" content="https://mathisdrn.github.io/images/share.png" />
 
   <title>
@@ -22,7 +22,7 @@
   </title>
 
   <!-- CSS -->
-  <link rel="stylesheet" href="{{ site.baseurl }}/styles.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/styles.css?v={{ site.time | date: '%s' }}">
   <!-- <link rel="stylesheet" href="styles.css"> -->
   <link href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" rel="stylesheet">
 
@@ -39,15 +39,5 @@
 
   <!-- Feed -->
   {% feed_meta %}
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YMVTT71WC1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-YMVTT71WC1');
-  </script>
 
 </head>

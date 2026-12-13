@@ -1,20 +1,16 @@
 <header id="masthead">
 	<h1>
 		<a href="{{ site.baseurl }}/" title="Home">{{ site.title }}</a>
-		<!-- <div class="mastheadspacer"/></div> -->
-		<!-- <span class="masthead-slash">/</span> -->
-		<!-- <small>{{ site.tagline }}</small> -->
 	</h1>
 	<nav>
 		<a href="{{ site.baseurl }}/cv-mathis-derenne.pdf">
 			<div><i class="fa fa-portrait icon icon-right-space"></i>CV</div>
 		</a>
-		<a href="{{ site.baseurl }}/projects">
+		<a href="{{ site.baseurl }}/projects"{% if page.url contains '/projects' %} class="active" aria-current="page"{% endif %}>
 			<div><i class="fa fa-shapes icon icon-right-space"></i>Projects</div>
 		</a>
-		<a href="{{ site.baseurl }}/about-me">
+		<a href="{{ site.baseurl }}/about-me"{% if page.url contains '/about-me' %} class="active" aria-current="page"{% endif %}>
 			<div><i class="fa fa-user icon icon-right-space"></i>About me</div>
 		</a>
 	</nav>
-
 </header>

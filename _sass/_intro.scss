@@ -171,7 +171,7 @@ $cv-icon-aspect-ratio: 1.33;
 }
 
 @media screen and (max-width: $homepage-pre-mobile) {
-	#intro-wrapper, .feature-title, .feature-text, .intro-text, .home-hr {
+	#intro-wrapper, #featured-projects, .feature-title, .feature-text, .intro-text, .home-hr {
 		grid-column: page !important;
 	}
 	#everything-else {
@@ -179,6 +179,116 @@ $cv-icon-aspect-ratio: 1.33;
 		display: flex;
 		flex-direction: row;
 	}
+}
+
+#featured-projects {
+	margin-top: 2.75rem;
+	margin-bottom: 1rem;
+}
+
+.featured-projects__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	padding-bottom: 0.55rem;
+	border-bottom: 1px solid $black-10;
+}
+
+.featured-projects__heading {
+	font-size: 1.15rem;
+	font-weight: 600;
+	color: $title-color;
+	margin: 0;
+}
+
+.featured-projects__view-all {
+	font-size: 0.88rem;
+	font-weight: 500;
+	color: $black-50;
+	transition: color 0.15s ease;
+
+	&:hover {
+		color: $title-color;
+		text-decoration: none;
+	}
+}
+
+.featured-project {
+	padding: 0.9rem 0;
+	border-bottom: 1px solid $black-05;
+
+	&:last-child {
+		border-bottom: none;
+	}
+}
+
+.featured-project__top {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.75rem;
+	flex-wrap: wrap;
+}
+
+.featured-project__title {
+	font-size: 1rem;
+	font-weight: 600;
+	color: $title-color;
+	line-height: 1.35;
+
+	a {
+		color: $title-color;
+		transition: color 0.15s ease;
+
+		&:hover {
+			color: $blue;
+			text-decoration: none;
+
+			.featured-project__arrow {
+				color: $blue;
+				transform: translate(1px, -1px);
+			}
+		}
+	}
+}
+
+.featured-project__arrow {
+	display: inline-block;
+	font-size: 0.85em;
+	color: $black-40;
+	margin-left: 0.1rem;
+	transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.featured-project__subtitle {
+	font-size: 0.8rem;
+	font-weight: 500;
+	color: $black-40;
+	white-space: nowrap;
+}
+
+.featured-project__description {
+	font-size: 0.88rem;
+	color: $black-60;
+	line-height: 1.45;
+	margin-top: 0.25rem;
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+
+	p {
+		margin: 0;
+		display: inline;
+	}
+}
+
+.featured-project__technologies {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem;
+	margin-top: 0.5rem;
 }
 
 @media screen and (max-width: $mobile) {

@@ -10,7 +10,7 @@ I am a naturally curious and detail-oriented person who enjoys understanding how
 
 What attracts me to data is the opportunity to understand complex systems as a whole. I enjoy the technical side of building pipelines, but I also love analyzing the data to find the story behind the numbers.
 
-Ultimately, my interests comes from connecting technical work to business context and delivering precise answers to meaningful questions.
+Ultimately, my interest comes from connecting technical work to business context and delivering precise answers to meaningful questions.
 
 ### What motivates me
 

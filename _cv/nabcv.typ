@@ -198,15 +198,15 @@
 
   // --- Gaps ---
   let gap = (
-    sidebar-section-above: 14pt,
-    sidebar-section-below: 10pt,
+    sidebar-section-above: 15pt,
+    sidebar-section-below: 12pt,
     sidebar-contact-between-items: -6pt,
-    sidebar-skill-between-items: 2.5pt,
+    sidebar-skill-between-items: 4pt,
     sidebar-values-between-items: -5pt,
     sidebar-hobbies-between-items: -5pt,
     sidebar-publication-between-items: 5pt,
-    main-section-above: 8pt,
-    main-section-below: 8pt,
+    main-section-above: 10pt,
+    main-section-below: 12pt,
     main-entry-above: 3pt,
     main-entry-below: 8pt,
     main-entry-title-to-date: -4pt,
@@ -330,7 +330,7 @@
         weight: fw.section-title,
         fill: t.secondary,
       )[
-        #fa-icon(icon) #title
+        #if icon != none and icon != "" [#fa-icon(icon) ]#title
       ]
     ]
     block(above: 0pt, below: gap.sidebar-section-above, body)
@@ -345,7 +345,7 @@
         weight: fw.section-title,
         fill: t.secondary,
       )[
-        #fa-icon(icon) #title
+        #if icon != none and icon != "" [#fa-icon(icon) ]#title
       ]
     ]
     v(gap.main-section-below)
@@ -383,6 +383,7 @@
       #set par(justify: true, leading: 0.65em)
       #show: section-text(section)
       #content
+      #v(gap.main-entry-below)
     ]
   }
 
@@ -398,7 +399,7 @@
     is-last: false,
   ) = {
     let entry-inner = {
-      v(gap.main-entry-above)
+      if not is-first { v(gap.main-entry-above) }
       grid(
         columns: (1fr, auto),
         [
@@ -616,6 +617,7 @@
         ])
       }
       #stack(spacing: 5pt, ..items)
+      #v(10pt)
     ],
     skills: () => {
       if skills != none {
@@ -624,7 +626,7 @@
           #for skill in skills [
             #text(weight: fw.skill-group)[
               #let icon = ski.at(skill.group, default: none)
-              #if icon != none [
+              #if icon != none and icon != "" [
                 #fa-icon(icon) #h(gap.icon-to-text) #skill.group
               ] else [
                 #skill.group
@@ -720,7 +722,11 @@
           #show: section-text("projects")
           #v(3pt)
           #for proj in projects [
-            #text(weight: fw.skill-group)[#parse-markup(proj.title)] \
+            #text(weight: fw.skill-group)[
+              #parse-markup(proj.title)#if proj.at("url", default: none) != none [
+                #h(0.25em)#{ "(" }#link(proj.url)[#text(fill: rgb("#355270"))[link#h(0.25em)#box(baseline: -0.05em)[#text(size: 0.6em)[#fa-icon("external-link")]]#h(0.06em)]]#{ ")" }
+              ]
+            ] \
             #v(0pt)
             #parse-markup(proj.description) \
             #v(gap.sidebar-skill-between-items)

@@ -1,5 +1,5 @@
 - title: "Orca: A data warehouse implementation"
-  description: "Orca is a data warehouse implementation around HackerNews data. It runs weekly in the cloud, extract data from API, transform the data, define a semantic model and provides interactive dashboard to answer analytical questions."
+  description: "Orca is a data warehouse implementation around Hacker News data. It runs weekly in the cloud, extracts data from an API, transforms the data, defines a semantic model, and provides an interactive dashboard to answer analytical questions."
   year: 2026
   starred: true
   type: personal
@@ -13,6 +13,7 @@
     - DuckDB
     - Malloy
     - Streamlit
+  primary_link: "https://github.com/mathisdrn/orca"
   url: "https://github.com/mathisdrn/orca"
 
 - title: "Conformal Prediction"
@@ -28,6 +29,7 @@
     - polars
     - scikit-learn
     - lifelines
+  primary_link: "https://mathisdrn.github.io/conformal-prediction/"
   code: "https://github.com/mathisdrn/conformal-prediction"
   demo: "https://mathisdrn.github.io/conformal-prediction/"
 
@@ -81,6 +83,7 @@
     - SHAP
     - DiCE
     - Captum
+  primary_link: "https://mathisdrn.github.io/explainable-ai/"
   code: "https://github.com/mathisdrn/explainable-ai"
   demo: "https://mathisdrn.github.io/explainable-ai/"
 
@@ -93,6 +96,7 @@
   technologies:
     - Python
     - NumPy
+  primary_link: "https://mathisdrn.github.io/reinforcement-learning/"
   code: "https://github.com/mathisdrn/reinforcement-learning"
   demo: "https://mathisdrn.github.io/reinforcement-learning/"
 
@@ -109,6 +113,7 @@
     - CamemBERT
     - Llama 3
     - LoRA
+  primary_link: "https://mathisdrn.github.io/nlp-representation-learning/"
   code: "https://github.com/mathisdrn/nlp-representation-learning"
   demo: "https://mathisdrn.github.io/nlp-representation-learning/"
 
@@ -122,6 +127,7 @@
     - Python
     - PyTorch
     - Fluke
+  primary_link: "https://github.com/mathisdrn/federated-learning"
   code: "https://github.com/mathisdrn/federated-learning"
 
 - title: "Computer Vision Billboard Anomaly Classifier"
@@ -147,6 +153,7 @@
     - Python
     - deepinverse
     - scikit-image
+  primary_link: "https://mathisdrn.github.io/inverse-problem/"
   code: "https://github.com/mathisdrn/inverse-problem"
   demo: "https://mathisdrn.github.io/inverse-problem/"
 
@@ -162,6 +169,7 @@
     - TensorFlow
     - XGBoost
     - skforecast
+  primary_link: "https://github.com/mathisdrn/rennesdatachallenge2024"
   code: "https://github.com/mathisdrn/rennesdatachallenge2024"
 
 - title: "Head Coach Dismissal Impact on Team's Performance"
@@ -174,6 +182,7 @@
   technologies:
     - R
     - Python
+  primary_link: "https://github.com/mathisdrn/head_coach_dismissal"
   code: "https://github.com/mathisdrn/head_coach_dismissal"
 
 - title: "Parametric & Non-Parametric Classification Benchmarks"
@@ -186,6 +195,7 @@
     - Python
     - scikit-learn
     - MyST
+  primary_link: "https://mathisdrn.github.io/classification-experiments/"
   code: "https://github.com/mathisdrn/classification-experiments"
   demo: "https://mathisdrn.github.io/classification-experiments/"
 
@@ -200,6 +210,7 @@
     - Python
     - scikit-learn
     - MyST
+  primary_link: "https://mathisdrn.github.io/nlp-classification/"
   code: "https://github.com/mathisdrn/nlp-classification"
   demo: "https://mathisdrn.github.io/nlp-classification/"
 
@@ -213,6 +224,7 @@
   technologies:
     - Python
     - scikit-learn
+  primary_link: "https://mathisdrn.github.io/manifold-learning/"
   code: "https://github.com/mathisdrn/manifold-learning"
   demo: "https://mathisdrn.github.io/manifold-learning/"
 
@@ -226,6 +238,7 @@
   technologies:
     - Go
     - Python
+  primary_link: "https://github.com/CGI-FR/RIMO"
   code: "https://github.com/CGI-FR/RIMO"
 
 - title: "Causal Inference Voucher Distribution System"
@@ -255,5 +268,6 @@
     - polars
     - Altair
     - scikit-learn
+  primary_link: "https://github.com/mathisdrn/Fuel-Consumption-App"
   code: "https://github.com/mathisdrn/Fuel-Consumption-App"
   demo: "https://fuel-consumption-app.streamlit.app/"

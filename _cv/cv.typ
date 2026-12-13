@@ -37,13 +37,19 @@
     Website: (icon: "globe", url-base: "https://"),
   ),
 
-  // Font Awesome icons for skills section
+  // Hide section header icons
+  section-icons: (
+    contact: none,
+    skills: none,
+    projects: none,
+    summary: none,
+    experience: none,
+    education: none,
+  ),
+
+  // Hide skill subgroup icons
   skill-icons: (
-    "Programming Languages": "terminal",
-    "Data Engineering": "diagram-project",
-    "BI & Data Apps": "chart-column",
-    "Data Science & ML": "cubes",
-    "DevOps & Tooling": "server",
+    "Languages": none,
   ),
 
   // Premium theme color palette
